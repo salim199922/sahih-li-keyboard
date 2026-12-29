@@ -1,0 +1,7 @@
+*.keystore
+*.apk
+*.ipa
+.env
+__pycache__/
+build/
+DerivedData/

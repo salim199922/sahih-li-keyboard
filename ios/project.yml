@@ -1,0 +1,34 @@
+# XcodeGen: يولّد مشروع Xcode من هذا الملف (brew install xcodegen && xcodegen generate)
+name: SahihLi
+options:
+  bundleIdPrefix: com.sahihli
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  SahihLi:
+    type: application
+    platform: iOS
+    sources: [App]
+    info:
+      path: App/Info.plist
+    entitlements:
+      path: App/App.entitlements
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.sahihli.keyboard
+      TARGETED_DEVICE_FAMILY: "1,2"
+      SWIFT_VERSION: "5.0"
+    dependencies:
+      - target: SahihLiKeyboard
+        embed: true
+  SahihLiKeyboard:
+    type: app-extension
+    platform: iOS
+    sources: [Keyboard]
+    info:
+      path: Keyboard/Info.plist
+    entitlements:
+      path: Keyboard/Keyboard.entitlements
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.sahihli.keyboard.extension
+      TARGETED_DEVICE_FAMILY: "1,2"
+      SWIFT_VERSION: "5.0"
