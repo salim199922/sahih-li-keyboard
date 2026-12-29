@@ -20,7 +20,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: sahih-li-android, path: android/sahih-li-keyboard.apk }
   ios:
-    runs-on: macos-15
+    runs-on: macos-26-intel
     steps:
       - uses: actions/checkout@v4
       - name: توليد المشروع وبناء IPA غير موقّع
